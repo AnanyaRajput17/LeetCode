@@ -6,23 +6,24 @@ class Solution {
             prefix[i + 1] = prefix[i] + nums[i];
         }
 
-        Deque<Integer> deque = new ArrayDeque<>();
-        int minLen = Integer.MAX_VALUE;
+        Deque<Integer> queue = new ArrayDeque<>();
+        int length = Integer.MAX_VALUE;
 
         for (int i = 0; i <= n; i++) {
-            // 1. Check if the smallest prefix sum in deque gives a subarray sum >= k
-            while (!deque.isEmpty() && prefix[i] - prefix[deque.peekFirst()] >= k) {
-                minLen = Math.min(minLen, i - deque.pollFirst());
+            // Check and pop from the FRONT (smallest prefix sum)
+            while (!queue.isEmpty() && prefix[i] - prefix[queue.peekFirst()] >= k) {
+                length = Math.min(length, i - queue.pollFirst());
             }
 
-            // 2. Maintain monotonic increasing order in the deque
-            while (!deque.isEmpty() && prefix[i] <= prefix[deque.peekLast()]) {
-                deque.pollLast();
+            // Pop from the BACK to keep prefix sums strictly increasing
+            while (!queue.isEmpty() && prefix[i] <= prefix[queue.peekLast()]) {
+                queue.pollLast();
             }
 
-            deque.offerLast(i);
+            // Add to the BACK
+            queue.offerLast(i);
         }
 
-        return minLen == Integer.MAX_VALUE ? -1 : minLen;
+        return length == Integer.MAX_VALUE ? -1 : length;
     }
 }
