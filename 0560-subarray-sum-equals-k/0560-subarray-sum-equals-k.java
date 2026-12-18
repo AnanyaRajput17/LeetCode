@@ -1,29 +1,21 @@
-import java.util.HashMap;
-import java.util.Map;
-
-public class Solution {
+class Solution {
     public int subarraySum(int[] nums, int k) {
+        int left = 0;
+        
         int count = 0;
-        int currentSum = 0;
-        
-        // Map stores: <PrefixSum, Frequency>
-        Map<Integer, Integer> prefixSumCount = new HashMap<>();
-        
-        // Base case: a prefix sum of 0 occurs once (empty subarray before index 0)
-        prefixSumCount.put(0, 1);
-        
-        for (int num : nums) {
-            currentSum += num;
-            
-            // Check if (currentSum - k) has been seen before
-            if (prefixSumCount.containsKey(currentSum - k)) {
-                count += prefixSumCount.get(currentSum - k);
+        int n = nums.length;
+        int sum = 0;
+        Map<Integer,Integer> map = new HashMap<>();
+        map.put(0,1);
+        while(left<n){
+            sum+=nums[left];
+            if(map.containsKey(sum-k)){
+                
+                count+=map.get(sum-k);
             }
-            
-            // Record the current prefix sum in the map
-            prefixSumCount.put(currentSum, prefixSumCount.getOrDefault(currentSum, 0) + 1);
+            map.put(sum,map.getOrDefault(sum,0)+1);
+            left++;
         }
-        
         return count;
     }
 }
