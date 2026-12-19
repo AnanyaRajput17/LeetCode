@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0051-n-queens](https://github.com/AnanyaRajput17/LeetCode/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/AnanyaRajput17/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
 | [0090-subsets-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/AnanyaRajput17/LeetCode/tree/master/0120-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnanyaRajput17/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0047-permutations-ii) |
+| [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnanyaRajput17/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/AnanyaRajput17/LeetCode/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AnanyaRajput17/LeetCode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AnanyaRajput17/LeetCode/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnanyaRajput17/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/AnanyaRajput17/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1755-closest-subsequence-sum](https://github.com/AnanyaRajput17/LeetCode/tree/master/1755-closest-subsequence-sum) |
@@ -596,4 +599,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/AnanyaRajput17/LeetCode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
