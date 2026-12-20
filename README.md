@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0047-permutations-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/AnanyaRajput17/LeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/AnanyaRajput17/LeetCode/tree/master/0054-spiral-matrix) |
+| [0056-merge-intervals](https://github.com/AnanyaRajput17/LeetCode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/AnanyaRajput17/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0047-permutations-ii) |
+| [0056-merge-intervals](https://github.com/AnanyaRajput17/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnanyaRajput17/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0721-accounts-merge](https://github.com/AnanyaRajput17/LeetCode/tree/master/0721-accounts-merge) |
@@ -609,6 +611,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/AnanyaRajput17/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/AnanyaRajput17/LeetCode/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
