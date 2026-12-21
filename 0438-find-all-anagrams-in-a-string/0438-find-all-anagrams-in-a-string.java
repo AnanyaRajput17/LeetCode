@@ -1,41 +1,24 @@
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
         List<Integer> list = new ArrayList<>();
-        int start = 0;
-        int end = 0;
-        int n = s.length();
-        HashMap<Character, Integer> map = new HashMap<>();
-        for (char c : p.toCharArray()) {
-            map.put(c, map.getOrDefault(c, 0) + 1);
-        }
-        int pl = p.length();
-        int count = map.size();
-        while (end < n) {
-            char c = s.charAt(end);
-            if (map.containsKey(c)) {
-                map.put(c, map.get(c) - 1);
-                if (map.get(c) == 0) {
-                    count--;
-                }
-            }
+        int n = s.length(), pl = p.length();
+        if (pl > n) return list;
 
-            if (end - start + 1 < pl) {
-                end++;
-            } else {
-                if (count == 0) {
-                    list.add(start);
-                }
-                char x = s.charAt(start);
-                if (map.containsKey(x)) {
-                    if (map.get(x) == 0) {
-                        count++;
-                    }
-                    map.put(x, map.get(x) + 1);
-                }
-                start++;
-                end++;
-            }
+        int[] pCount = new int[26];
+        int[] sCount = new int[26];
+        for (int i = 0; i < pl; i++) {
+            pCount[p.charAt(i) - 'a']++;
+            sCount[s.charAt(i) - 'a']++;
         }
+
+        if (Arrays.equals(pCount, sCount)) list.add(0);
+
+        for (int i = pl; i < n; i++) {
+            sCount[s.charAt(i) - 'a']++;
+            sCount[s.charAt(i - pl) - 'a']--;
+            if (Arrays.equals(pCount, sCount)) list.add(i - pl + 1);
+        }
+
         return list;
     }
 }
