@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0037-sudoku-solver](https://github.com/AnanyaRajput17/LeetCode/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/AnanyaRajput17/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/AnanyaRajput17/LeetCode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/AnanyaRajput17/LeetCode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/AnanyaRajput17/LeetCode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/AnanyaRajput17/LeetCode/tree/master/0056-merge-intervals) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/AnanyaRajput17/LeetCode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/AnanyaRajput17/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/AnanyaRajput17/LeetCode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/AnanyaRajput17/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/AnanyaRajput17/LeetCode/tree/master/0064-minimum-path-sum) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AnanyaRajput17/LeetCode/tree/master/0002-add-two-numbers) |
+| [0048-rotate-image](https://github.com/AnanyaRajput17/LeetCode/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/AnanyaRajput17/LeetCode/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/AnanyaRajput17/LeetCode/tree/master/0062-unique-paths) |
 | [0279-perfect-squares](https://github.com/AnanyaRajput17/LeetCode/tree/master/0279-perfect-squares) |
